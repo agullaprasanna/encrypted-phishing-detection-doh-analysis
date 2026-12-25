@@ -1,0 +1,16 @@
+=== Model Evaluation ===
+
+Accuracy: 0.9767
+Precision: 0.9965
+Recall: 0.9567
+F1-score: 0.9762
+ROC-AUC: 0.9944
+
+              precision    recall  f1-score   support
+
+       Legit       0.96      1.00      0.98       300
+    Phishing       1.00      0.96      0.98       300
+
+    accuracy                           0.98       600
+   macro avg       0.98      0.98      0.98       600
+weighted avg       0.98      0.98      0.98       600
